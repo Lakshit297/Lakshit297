@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Lakshit&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building+at+the+intersection+of+Software%2C+IoT+%26+Cyber+Security&descAlignY=62&descSize=16)
+(https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Lakshit&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building+at+the+intersection+of+Software%2C+IoT+%26+Cyber+Security&descAlignY=62&descSize=16)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Lakshit+%F0%9F%91%8B;Full+Stack+%7C+IoT+%7C+Cyber+Security;Web+Dev+%7C+Database+%7C+Cloud;Always+building%2C+always+learning+%F0%9F%9A%80)](https://git.io/typing-svg)
 
